@@ -44,7 +44,7 @@ ShopGenie is my own product. The live app is at **[shop-genie-liard.vercel.app](
 
 A shop connects its Facebook Page, Instagram account or WhatsApp Business number. The bot then answers customers about products and prices by text, photo or voice note, using that shop's own catalog and training data. Customers write in Bangla, romanised Bangla and English, often mixed. Owners get a dashboard with a shared inbox and human handoff. Platform staff get an admin console for plans, payments, AI cost and moderation.
 
-This is the project where I show how I **manage, optimise and run** a complex system. It is one TypeScript API plus a pool of queue workers, over MongoDB, Redis and a vector store, with a separate React app. The four pages under [`docs/engineering/`](docs/engineering/) go deeper:
+This is the project where I show how I **manage, optimise and run** a complex system. It is one TypeScript API plus a pool of queue workers, over MongoDB, Redis and a vector store, with a separate React app. The pages under [`docs/engineering/`](docs/engineering/) go deeper. Start with the system flows if you want to see how the parts connect:
 
 | Topic | The idea in one line | Page |
 |---|---|---|
@@ -52,14 +52,13 @@ This is the project where I show how I **manage, optimise and run** a complex sy
 | Reliability | Decide what a failure does before it happens, in one place | [`reliability.md`](docs/engineering/reliability.md) |
 | Performance | A performance rule gets a test, not a comment | [`performance-and-scale.md`](docs/engineering/performance-and-scale.md) |
 | Security and process | Isolation in four independent layers, tests matched to risk | [`security-and-process.md`](docs/engineering/security-and-process.md) |
+| **System flows** | Twelve detailed diagrams: every API call, the gates, chat, the image pipeline, caching, queues, owner, staff and money | [`system-flows.md`](docs/engineering/system-flows.md) |
 
 > **Honest scope.** There is no load test in the repository, so I publish structure and numbers that come from the code (limits, counts, retries), not throughput claims.
 
 <img src="assets/divider.svg" width="100%" alt="">
 
 ## ◈ Preview
-
-**Desktop**
 
 <table width="100%">
 <tr>
@@ -79,24 +78,6 @@ This is the project where I show how I **manage, optimise and run** a complex sy
 
 **Admin console**<br/>
 <img src="docs/images/admin-panel.png" alt="ShopGenie admin console" width="100%">
-
-</td>
-</tr>
-</table>
-
-**Mobile**
-
-<table width="100%">
-<tr>
-<td width="25%" valign="top">
-
-**Home**<br/>
-<img src="docs/images/mobile-home.png" alt="ShopGenie mobile home page" width="100%">
-
-</td>
-<td width="75%" valign="top">
-
-Open the [live demo](https://shop-genie-liard.vercel.app/) to see the product.
 
 </td>
 </tr>
@@ -307,7 +288,7 @@ erDiagram
   MESSAGE ||--o{ AI_CALL_LOG : costs
 ```
 
-More: [`docs/architecture.md`](docs/architecture.md) · [`docs/database-design.md`](docs/database-design.md) · [`docs/api-overview.md`](docs/api-overview.md)
+More: [`docs/engineering/system-flows.md`](docs/engineering/system-flows.md) (twelve detailed flows) · [`docs/architecture.md`](docs/architecture.md) · [`docs/database-design.md`](docs/database-design.md) · [`docs/api-overview.md`](docs/api-overview.md)
 
 <img src="assets/divider.svg" width="100%" alt="">
 
