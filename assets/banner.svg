@@ -1,0 +1,51 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="320" viewBox="0 0 1200 320" role="img" aria-labelledby="t d">
+  <title id="t">ShopGenie</title>
+  <desc id="d">ShopGenie, a multi-tenant AI chatbot platform for online shops, with signed webhooks, queue workers and quota billing</desc>
+  <defs>
+    <linearGradient id="bg" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0" stop-color="#0B0E1A"/>
+      <stop offset="1" stop-color="#171B33"/>
+    </linearGradient>
+    <linearGradient id="accent" x1="0" y1="0" x2="1" y2="0">
+      <stop offset="0" stop-color="#8B7CF6"/>
+      <stop offset="1" stop-color="#FBBF24"/>
+    </linearGradient>
+    <radialGradient id="glow" cx="0.82" cy="0.2" r="0.6">
+      <stop offset="0" stop-color="#6366F1" stop-opacity="0.35"/>
+      <stop offset="1" stop-color="#6366F1" stop-opacity="0"/>
+    </radialGradient>
+    <pattern id="grid" width="40" height="40" patternUnits="userSpaceOnUse">
+      <path d="M40 0H0V40" fill="none" stroke="#8B7CF6" stroke-opacity="0.08" stroke-width="1"/>
+    </pattern>
+  </defs>
+  <rect width="1200" height="320" fill="url(#bg)"/>
+  <rect width="1200" height="320" fill="url(#grid)"/>
+  <rect width="1200" height="320" fill="url(#glow)"/>
+
+  <!-- code window -->
+  <g transform="translate(770 52)">
+    <rect width="370" height="216" rx="14" fill="#0B0E1A" stroke="#8B7CF6" stroke-opacity="0.35"/>
+    <circle cx="22" cy="22" r="5" fill="#F87171"/>
+    <circle cx="40" cy="22" r="5" fill="#FBBF24"/>
+    <circle cx="58" cy="22" r="5" fill="#34D399"/>
+    <g font-family="Consolas, Menlo, monospace" font-size="15">
+      <text x="24" y="66" fill="#8B7CF6">if</text>
+      <text x="46" y="66" fill="#94A3B8">(!hasTenantFilter(</text>
+      <text x="196" y="66" fill="#FBBF24">filter</text>
+      <text x="246" y="66" fill="#94A3B8">)) {</text>
+      <text x="44" y="96" fill="#8B7CF6">throw</text>
+      <text x="100" y="96" fill="#EEF0FA">new InternalError(</text>
+      <text x="64" y="126" fill="#FBBF24">"tenant_filter_missing"</text>
+      <text x="24" y="156" fill="#94A3B8">}</text>
+      <text x="24" y="186" fill="#94A3B8">// no query leaves its shop</text>
+    </g>
+  </g>
+
+  <g font-family="'Segoe UI', Helvetica, Arial, sans-serif">
+    <text x="64" y="104" fill="#8B7CF6" font-size="15" font-weight="600" letter-spacing="4">AI CHATBOT SAAS</text>
+    <text x="64" y="176" fill="#EEF0FA" font-size="72" font-weight="800" letter-spacing="-1">ShopGenie</text>
+    <rect x="66" y="196" width="150" height="4" rx="2" fill="url(#accent)"/>
+    <text x="64" y="244" fill="#94A3B8" font-size="21">Replies for online shops on Messenger, Instagram and</text>
+    <text x="64" y="274" fill="#94A3B8" font-size="21">WhatsApp. Multi-tenant, queued, cached and metered.</text>
+  </g>
+</svg>
